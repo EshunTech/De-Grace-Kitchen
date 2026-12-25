@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="theme-color" content="#ff7900" />
+    <meta
+      name="description"
+      content="The Grace Kitchen in Tarkwa Bonsa. Explore our meals and order directly on WhatsApp."
+    />
+
+    <title>The Grace Kitchen | Food & Orders</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container navbar">
+        <a href="#home" class="brand">
+          <img src="images/logo.svg" alt="The Grace Kitchen logo" />
+          <span>The Grace Kitchen</span>
+        </a>
+
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav id="navigation" class="navigation">
+          <a href="#home">Home</a>
+          <a href="#menu">Our Menu</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+
+          <a href="#menu" class="nav-order"> Order Now </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="container hero-content">
+          <p class="eyebrow">WELCOME TO THE GRACE KITCHEN</p>
+
+          <h1>
+            Delicious Meals,
+            <span>Made with Love.</span>
+          </h1>
+
+          <p class="hero-description">
+            Enjoy your favourite meals at affordable prices. Order from The
+            Grace Kitchen in Tarkwa Bonsa.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#menu" class="btn btn-primary"> Explore Our Menu </a>
+
+            <a
+              href="https://wa.me/233557326625?text=Hello%20The%20Grace%20Kitchen%2C%20I%20would%20like%20to%20order."
+              class="btn btn-whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Business Highlights -->
+      <section class="highlights">
+        <div class="container highlight-grid">
+          <div class="highlight">
+            <strong>Affordable Meals</strong>
+            <p>Great food at friendly prices</p>
+          </div>
+
+          <div class="highlight">
+            <strong>Delivery Available</strong>
+            <p>Enquire about delivery</p>
+          </div>
+
+          <div class="highlight">
+            <strong>Advance Orders</strong>
+            <p>Plan your meals ahead</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Food Menu -->
+      <section id="menu" class="menu-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">OUR FOOD</p>
+            <h2>Explore Our Menu</h2>
+            <p>Choose a meal and enquire about prices and availability.</p>
+          </div>
+
+          <div class="food-grid">
+            <article class="food-card">
+              <img
+                src="images/plain-rice.jpg"
+                alt="Plate of plain rice"
+                loading="lazy"
+              />
+
+              <div class="food-info">
+                <h3>Plain Rice</h3>
+                <p>Affordable prices</p>
+                <button class="order-btn" data-food="Plain Rice">
+                  Order Plain Rice
+                </button>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <img
+                src="images/jollof.jpg"
+                alt="Ghanaian jollof rice"
+                loading="lazy"
+              />
+
+              <div class="food-info">
+                <h3>Jollof Rice</h3>
+                <p>Affordable prices</p>
+                <button class="order-btn" data-food="Jollof Rice">
+                  Order Jollof Rice
+                </button>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <img
+                src="images/waakye.jpg"
+                alt="Ghanaian waakye"
+                loading="lazy"
+              />
+
+              <div class="food-info">
+                <h3>Waakye</h3>
+                <p>Affordable prices</p>
+                <button class="order-btn" data-food="Waakye">
+                  Order Waakye
+                </button>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <img
+                src="images/indomie.jpg"
+                alt="Prepared Indomie noodles"
+                loading="lazy"
+              />
+
+              <div class="food-info">
+                <h3>Indomie</h3>
+                <p>Affordable prices</p>
+                <button class="order-btn" data-food="Indomie">
+                  Order Indomie
+                </button>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <img
+                src="images/fufu.jpg"
+                alt="Ghanaian fufu with soup"
+                loading="lazy"
+              />
+
+              <div class="food-info">
+                <h3>Fufu</h3>
+                <p>Affordable prices</p>
+                <button class="order-btn" data-food="Fufu">Order Fufu</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <div class="container">
+          <p class="eyebrow">ABOUT US</p>
+
+          <h2>Welcome to The Grace Kitchen</h2>
+
+          <p>
+            We serve delicious and affordable meals in Tarkwa Bonsa. From jollof
+            rice and waakye to fufu and Indomie, explore our menu and contact us
+            to place your order.
+          </p>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <h2>Contact & Opening Hours</h2>
+
+          <div class="contact-grid">
+            <div>
+              <h3>Location</h3>
+              <p>Tarkwa Bonsa, Ghana</p>
+            </div>
+
+            <div>
+              <h3>Opening Hours</h3>
+              <p>Sunday – Saturday</p>
+              <p>6:00 AM – 10:00 PM</p>
+            </div>
+
+            <div>
+              <h3>Call Us</h3>
+              <a href="tel:+233557326625"> 055 732 6625 </a>
+            </div>
+          </div>
+
+          <a
+            href="https://wa.me/233557326625"
+            class="btn btn-whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chat on WhatsApp
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; <span id="year"></span>
+          The Grace Kitchen. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
