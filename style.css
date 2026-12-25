@@ -741,3 +741,24 @@ h2 {
     transform: none;
   }
 }
+
+#installApp {
+  background: #f57c00;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(245, 124, 0, 0.3);
+}
+
+#installApp:hover {
+  background: #e56b00;
+  transform: translateY(-2px);
+}
+
+#installApp[hidden] {
+  display: none;
+}
