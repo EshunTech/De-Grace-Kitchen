@@ -1,4 +1,4 @@
-const CACHE_NAME = "grace-kitchen-v1";
+const CACHE_NAME = "de-grace-kitchen-v2";
 
 const FILES_TO_CACHE = [
   "./",

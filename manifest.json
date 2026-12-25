@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "The Grace Kitchen",
-  "short_name": "Grace Kitchen",
-  "description": "Browse our food menu and order directly through WhatsApp.",
+  "name": "DE-GRACE KITCHEN",
+  "short_name": "DE-GRACE",
+  "description": "Discover delicious meals and order directly from DE-GRACE KITCHEN.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
