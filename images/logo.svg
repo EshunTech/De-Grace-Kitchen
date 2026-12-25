@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="96" fill="#FF7900"/>
+  <circle cx="100" cy="100" r="86"
+          fill="none" stroke="#C5EB85" stroke-width="5"/>
+
+  <!-- Chef's hat -->
+  <path d="M66 77
+           C45 73 47 45 67 43
+           C72 23 100 22 110 38
+           C132 30 150 50 140 67
+           C137 73 132 76 124 77
+           L124 91 L66 91 Z"
+        fill="#FFFFFF"/>
+
+  <path d="M66 82 H124"
+        stroke="#C94B00" stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- Brand initials -->
+  <text x="100" y="140"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="54" font-weight="bold"
+        fill="#FFFFFF">GK</text>
+
+  <!-- Decorative accent -->
+  <path d="M72 153 Q100 169 128 153"
+        fill="none" stroke="#C5EB85"
+        stroke-width="6" stroke-linecap="round"/>
+</svg>
